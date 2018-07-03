@@ -41,7 +41,7 @@
 	- MySQL >= 5.6
 	- Nginx >= 1.10
 
-	![image1](https://tsplus.zhibocloud.cn/api/v2/files/9987)
+	![image1](https://image.zhibocloud.cn/2018/06/14/0316/1Vhven5NfzXQOwYQUYBL5hT1feJORErsahzBhl7N.png)
 
 4. 克隆代码并赋予777权限
 	```
